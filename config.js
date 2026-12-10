@@ -1,5 +1,5 @@
 /* Environment setting. Test builds show a banner. */
-var APP_ENV = "test";
+var APP_ENV = "production";
 
 document.addEventListener("DOMContentLoaded", function () {
   if (APP_ENV === "test") {
